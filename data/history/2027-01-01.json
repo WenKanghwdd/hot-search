@@ -1,0 +1,15 @@
+{
+  "date": "2027-01-01",
+  "snapshots": [
+    {
+      "time": "05:36:13",
+      "platforms": {
+        "weibo": null,
+        "douyin": null,
+        "baidu": null,
+        "toutiao": null,
+        "sogou": null
+      }
+    }
+  ]
+}
